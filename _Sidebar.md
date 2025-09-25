@@ -13,19 +13,7 @@
 - [Politics](Sections/Politics)
 - [Systems Overview](Sections/Systems)
 
----
 
-## 🐾 Bestiary
-- [Bloombeattle](Creatures/Bloombeattle)
-- [Landshark](Creatures/Landshark)
-- [Hollowdeer](Creatures/Hollowdeer)
-- [Mirefang](Creatures/Mirefang)
-- [Velourian](Creatures/Velourian)
-- [Armored Worm](Creatures/Armored_Worm)
-- [Sleeper](Creatures/Sleeper)
-- [Wobbler](Creatures/Wobbler)
-
-> Tip: Add new creatures here as you publish them (e.g., Armored Worm, Sleeper, Wobbler).
 
 ---
 
@@ -39,6 +27,21 @@
 - [Training System](Systems/Training_System)
 - [Personality Evolution](Systems/Personality_Evolution)
 - [Politics & Governance](Systems/Politics_And_Governance)
+
+---
+
+
+## 🐾 Bestiary
+- [Bloombeattle](Creatures/Bloombeattle)
+- [Landshark](Creatures/Landshark)
+- [Hollowdeer](Creatures/Hollowdeer)
+- [Mirefang](Creatures/Mirefang)
+- [Velourian](Creatures/Velourian)
+- [Armored Worm](Creatures/Armored_Worm)
+- [Sleeper](Creatures/Sleeper)
+- [Wobbler](Creatures/Wobbler)
+
+> Tip: Add new creatures here as you publish them (e.g., Armored Worm, Sleeper, Wobbler).
 
 ---
 
