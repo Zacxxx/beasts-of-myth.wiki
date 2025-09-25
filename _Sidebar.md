@@ -5,7 +5,7 @@
 ---
 
 ## 📚 Sections
-- [Creatures Index](Sections/Creatures)
+- [Bestiary](Sections/Creatures)
 - [Music & Arts](Sections/Music)
 - [Objects & Structures](Sections/Objects)
 - [Quests](Sections/Quests)
