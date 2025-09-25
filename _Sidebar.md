@@ -21,6 +21,9 @@
 - [Hollowdeer](Creatures/Hollowdeer)
 - [Mirefang](Creatures/Mirefang)
 - [Velourian](Creatures/Velourian)
+- [Armored Worm](Creatures/Armored_Worm)
+- [Sleeper](Creatures/Sleeper)
+- [Wobbler](Creatures/Wobbler)
 
 > Tip: Add new creatures here as you publish them (e.g., Armored Worm, Sleeper, Wobbler).
 
