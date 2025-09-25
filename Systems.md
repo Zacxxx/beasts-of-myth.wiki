@@ -83,19 +83,33 @@ Mercenary Politics: Bands feud, ally, and drag the colony into their own vendett
 
 Unique Events: A mercenary band may demand refuge, ask for revenge contracts, or invite colonists to joint raids.
 
-### 🧑‍🏫 [Training & Personality Evolution](Training_And_Personality_Evolution)
+### 🧑‍🏫 [Training System](Training_System)
 
-Colonists are no longer frozen in time; they grow, teach, and change.
+
+Training is elevated into an active colony activity with real payoff.
 
 Training Stations: Specialized equipment lets pawns train alone or mentor others, raising skills efficiently.
 
 Drills & Exercises: Colonists participate in combat simulations, crafting labs, or artistic workshops.
+
+Skill Specialization: Pawns can focus on narrow skill trees, excelling in stealth, combat, art, or diplomacy.
+
+Mentorship: Experienced pawns can pass on skill experience to rookies, accelerating their growth.
+
+### 🧠 [Personality Evolution](Personality_Evolution)
+
+
+Colonists are no longer frozen in time; their minds evolve with experience.
 
 Personality Growth: Pawns evolve — trauma may make them hardened, therapy may soften them, leadership may awaken ambition.
 
 Dynamic Backstories: Backstories rewrite based on life experiences. A “drifter” might become “village elder” after decades of leadership.
 
 Trait Shifts: New system allows traits to fade, strengthen, or be replaced over time.
+
+Therapy & Reflection: Pawns can engage in therapeutic or meditative activities to actively shape their personalities.
+
+Conflict & Change: Pawns may lose traits after traumatic events or adopt new quirks from cultural influence.
 
 ### 🏛️ [Politics & Governance](Politics_And_Governance)
 
