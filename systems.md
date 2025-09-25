@@ -4,7 +4,7 @@ This page details the core system overhauls and new mechanics introduced by the 
 
 Each section below links to a dedicated page with deeper explanations, examples, and lore.
 
-🌍 [Map & World Systems](Map_And_World_Systems)
+### 🌍 [Map & World Systems](Map_And_World_Systems)
 
 The world itself becomes a living, shifting environment rather than a static stage.
 
@@ -16,7 +16,7 @@ World Events: Borders expand or collapse dynamically. Herd migrations, Sleeper s
 
 Exploration Rewards: Hidden caches, ancient musical scores, or powerful sonic relics are found only by daring expeditions.
 
-🐫 [Caravan System](Caravan_System)
+### 🐫 [Caravan System](Caravan_System)
 
 Caravans are no longer mere delivery units; they are the arteries of culture, diplomacy, and survival.
 
@@ -30,7 +30,7 @@ Diplomatic Missions: Caravans can act as embassies, delivering ultimatums, tribu
 
 Hazards: Randomized encounters include mercenary ambushes, Sleeper songs in the night, or Herd emissaries seeking parley.
 
-🕵️ [Stealth System](Stealth_System)
+### 🕵️ [Stealth System](Stealth_System)
 
 Stealth is elevated from a fringe mechanic into a core survival and warfare tool.
 
@@ -42,7 +42,7 @@ Structures: Soundproof walls, hidden passages, or burrow traps add tactical dept
 
 Gameplay Loop: Night raids, sabotage, and infiltration missions are now viable strategies.
 
-🔊 [Sound System](Sound_System)
+### 🔊 [Sound System](Sound_System)
 
 
 Sound is both weapon and wonder, affecting combat, mood, and environment.
@@ -57,7 +57,7 @@ Hearing Mechanics: Pawns risk permanent hearing loss; specialized headsets or in
 
 Sonic Infrastructure: Echo Chambers, Resonant Totems, and Concert Halls integrate into colony layout.
 
-🤝 [Diplomacy & Dialog](Diplomacy_And_Dialog)
+### 🤝 [Diplomacy & Dialog](Diplomacy_And_Dialog)
 
 Diplomacy is no longer a flat goodwill number but a nuanced web of relationships.
 
@@ -71,7 +71,7 @@ Hospitality Integration: Visitors attend concerts, feasts, and rituals. Their im
 
 Dynamic Relations: Rivalries and betrayals become organic, with pawns remembering slights and honoring debts.
 
-⚔️ [Mercenary System](Mercenary_System)
+### ⚔️ [Mercenary System](Mercenary_System)
 
 Mercenaries become full actors in the RimWorld stage.
 
@@ -83,7 +83,7 @@ Mercenary Politics: Bands feud, ally, and drag the colony into their own vendett
 
 Unique Events: A mercenary band may demand refuge, ask for revenge contracts, or invite colonists to joint raids.
 
-🧑‍🏫 [Training & Personality Evolution](Training_And_Personality_Evolution)
+### 🧑‍🏫 [Training & Personality Evolution](Training_And_Personality_Evolution)
 
 Colonists are no longer frozen in time; they grow, teach, and change.
 
@@ -97,7 +97,7 @@ Dynamic Backstories: Backstories rewrite based on life experiences. A “drifter
 
 Trait Shifts: New system allows traits to fade, strengthen, or be replaced over time.
 
-🏛️ [Politics & Governance](Politics_And_Governance)
+### 🏛️ [Politics & Governance](Politics_And_Governance)
 
 
 Governance moves from abstract ideology to practical systems of rule.
@@ -112,7 +112,7 @@ Integrated DLC Overhaul: Royalty and Ideology mechanics are rewritten into a coh
 
 Political Intrigue: Pawns may form cliques, plot coups, or assassinate rivals if governance falters.
 
-✨ [Philosophy](Philosophy)
+### ✨ [Philosophy](Philosophy)
 
 
 The Systems of Civility expand RimWorld beyond survival: caravans become cultural tours, stealth becomes strategy, politics becomes negotiation, and personality becomes evolution.
