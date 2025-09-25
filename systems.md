@@ -1,4 +1,4 @@
-⚙️ ##Civility Systems
+⚙️ ## Civility Systems
 
 This page details the core system overhauls and new mechanics introduced by the Civility mod. These changes reshape the way colonies interact with the world, other factions, and themselves, moving RimWorld closer to a full civilization simulator.
 
