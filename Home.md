@@ -1,4 +1,4 @@
-# 🕊️ Civility — Total Expansion Mod
+# 🕊️ Civility — Expansion Mod
 
 Welcome to the **Civility Wiki**!
 Civility is an ambitious expansion mod for RimWorld that transforms the game into a deeper social, political, and cultural simulation. It combines new creatures, quests, factions, and systems with complete overhauls of core gameplay.
