@@ -13,7 +13,7 @@ Civility is an ambitious expansion mod for RimWorld that transforms the game int
 * [Objects & Structures](Objects) → 100+ objects and 50+ structures expanding economy and culture.
 * [Systems](Systems) → Overhauls to caravans, maps, diplomacy, settlements, stealth, training, and more.
 * [Music & Arts](Music) → A complete rework of instruments, concerts, rituals, and artistic life.
-* [Politics & Ideology](Politics) → New political systems, social roles, memes, and rituals integrated with DLCs.
+* [Politics & Ideology](Systems/Politics_And_Governance.md) → New political systems, social roles, memes, and rituals integrated with DLCs.
 
 ---
 
